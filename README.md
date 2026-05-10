@@ -55,3 +55,25 @@ The MVP generates `run_fsdb_extract.sh` and `open_case.tcl`, but the exact WaveU
 - No direct LLM access to raw FSDB data.
 - EDA tool execution is opt-in via `--execute-tools`.
 
+## Trellis Workflow
+
+This repository is managed with Trellis.
+
+Start each development session with:
+
+```bash
+python3 ./.trellis/scripts/get_context.py
+```
+
+Read the injected task PRD and the backend specs before changing code:
+
+```bash
+cat .trellis/spec/backend/index.md
+python3 ./.trellis/scripts/task.py list
+```
+
+The current planned iteration is tracked in:
+
+```text
+.trellis/tasks/05-10-verdi-2023-waveutils-integration/
+```

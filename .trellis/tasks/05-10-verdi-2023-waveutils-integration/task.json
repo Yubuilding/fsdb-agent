@@ -1,0 +1,52 @@
+{
+  "id": "verdi-2023-waveutils-integration",
+  "name": "verdi-2023-waveutils-integration",
+  "title": "Integrate VCS/Verdi 2023 WaveUtils execution",
+  "description": "Replace MVP stubs with verified VCS/Verdi 2023 fsdbextract/fsdbreport/nTrace integration while preserving deterministic tool boundaries.",
+  "status": "planning",
+  "dev_type": "backend",
+  "scope": "tools",
+  "priority": "P1",
+  "creator": "gary",
+  "assignee": "gary",
+  "createdAt": "2026-05-10",
+  "completedAt": null,
+  "branch": null,
+  "base_branch": "main",
+  "worktree_path": null,
+  "current_phase": 0,
+  "next_action": [
+    {
+      "phase": 1,
+      "action": "implement"
+    },
+    {
+      "phase": 2,
+      "action": "check"
+    },
+    {
+      "phase": 3,
+      "action": "finish"
+    },
+    {
+      "phase": 4,
+      "action": "create-pr"
+    }
+  ],
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [
+    "run_debug.py",
+    "fsdb_agent/pipeline.py",
+    "tools/fsdb_extract.py",
+    "tools/fsdb_report.py",
+    "tools/gen_verdi_tcl.py",
+    "docs/verdi_tcl_notes.md",
+    "README.md"
+  ],
+  "notes": "Use VCS/Verdi 2023 as the source of truth for command syntax; use the 2019 Markdown manual only as secondary reference.",
+  "meta": {}
+}
