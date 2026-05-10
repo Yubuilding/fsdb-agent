@@ -1,0 +1,14 @@
+rules:
+  req_ack_hold:
+    description: req must remain asserted until ack is observed.
+    required_signals: [clk, rst_n, req, ack]
+  valid_ready_stability:
+    description: data must remain stable while valid is high and ready is low.
+    required_signals: [clk, rst_n, valid, ready, data]
+  x_z_propagation:
+    description: report the earliest X/Z value in the focus window.
+    required_signals: []
+  stuck_signal:
+    description: report control signals that do not toggle in the focus window.
+    required_signals: []
+

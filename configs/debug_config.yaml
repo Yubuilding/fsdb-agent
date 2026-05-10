@@ -1,0 +1,35 @@
+project:
+  top: tb_top.u_dut
+  clk_patterns: ["clk", "core_clk", "phy_clk"]
+  rst_patterns: ["rst_n", "reset_n", "por_n"]
+
+trace:
+  default_depth: 3
+  stop_at:
+    - register
+    - fsm_state
+    - fifo_status
+    - clock_domain_boundary
+  prefer_signal_patterns:
+    - "*valid*"
+    - "*ready*"
+    - "*req*"
+    - "*ack*"
+    - "*state*"
+    - "*full*"
+    - "*empty*"
+    - "*err*"
+
+window:
+  default_pre: 1000ns
+  default_post: 100ns
+  hang_pre: 5000ns
+  reset_pre: 0ns
+
+safety:
+  allow_shell: false
+  allow_delete: false
+  allow_full_regression: false
+  max_extract_window: 10000ns
+  require_confirm_for_rerun: true
+

@@ -1,0 +1,4 @@
+UVM_INFO @ 124000ns: uvm_test_top.env [RUN] starting final traffic burst
+UVM_ERROR @ 125430ns: uvm_test_top.env.scoreboard [MISMATCH] scoreboard mismatch txn=txn_1024 signal tb_top.u_dut.u_req_ack.data expected=0x55 actual=0xaa
+Assertion failed at time 125440ns: tb_top.u_dut.u_req_ack.req dropped before ack
+

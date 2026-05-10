@@ -1,0 +1,13 @@
+[project]
+name = "fsdb-agent"
+version = "0.1.0"
+description = "Deterministic VCS/Verdi/FSDB debug package generator."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fsdb-agent-debug = "run_debug:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

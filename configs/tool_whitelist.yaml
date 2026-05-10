@@ -1,0 +1,17 @@
+allowed_tools:
+  - parse_uvm_log
+  - plan_fail_window
+  - trace_topology
+  - fsdb_extract
+  - fsdb_report
+  - analyze_waveform
+  - rank_suspects
+  - gen_verdi_tcl
+  - gen_report
+
+blocked_actions:
+  - delete_files
+  - run_full_regression
+  - open_large_fsdb_without_window
+  - unrestricted_shell
+
