@@ -7,7 +7,7 @@ dependencies = []
 
 [project.scripts]
 fsdb-agent-debug = "run_debug:main"
+fsdb-agent-eda-session = "fsdb_agent.eda_session:main"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
-

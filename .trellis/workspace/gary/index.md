@@ -8,8 +8,8 @@
 
 <!-- @@@auto:current-status -->
 - **Active File**: `journal-1.md`
-- **Total Sessions**: 1
-- **Last Active**: 2026-05-10
+- **Total Sessions**: 3
+- **Last Active**: 2026-05-26
 <!-- @@@/auto:current-status -->
 
 ---
@@ -19,7 +19,7 @@
 <!-- @@@auto:active-documents -->
 | File | Lines | Status |
 |------|-------|--------|
-| `journal-1.md` | ~39 | Active |
+| `journal-1.md` | ~127 | Active |
 <!-- @@@/auto:active-documents -->
 
 ---
@@ -29,6 +29,8 @@
 <!-- @@@auto:session-history -->
 | # | Date | Title | Commits |
 |---|------|-------|---------|
+| 3 | 2026-05-26 | Add OneTrace contributor probe artifacts | - |
+| 2 | 2026-05-11 | Wire xvfb-run + verdi -batch -kdb into KDB topology trace | - |
 | 1 | 2026-05-10 | Add Trellis workflow management | `6683412` |
 <!-- @@@/auto:session-history -->
 
